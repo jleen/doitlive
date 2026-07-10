@@ -767,6 +767,7 @@ dependencies = [
 dev = [
     { name = "pytest" },
     { name = "ruff" },
+    { name = "supriya-ugen-stubs" },
     { name = "textual-dev" },
     { name = "ty" },
 ]
@@ -784,6 +785,7 @@ requires-dist = [
 dev = [
     { name = "pytest", specifier = ">=9.0.2" },
     { name = "ruff", specifier = ">=0.14.11" },
+    { name = "supriya-ugen-stubs", git = "https://github.com/jleen/supriya-ugen-stubs" },
     { name = "textual-dev", specifier = ">=1.8.0" },
     { name = "ty", specifier = ">=0.0.7" },
 ]
@@ -898,6 +900,11 @@ dependencies = [
     { name = "uqbar" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/59/f2/8d17ac8c26319c97b0dc925cd45b962e3d7727d960a538c3a8abf9011577/supriya-25.9b1.tar.gz", hash = "sha256:38072c3bdb3a1a20b340fe4a1162f9b37e959813422883acda29119c2757e8d2", size = 5338584, upload-time = "2025-09-19T23:04:00.468Z" }
+
+[[package]]
+name = "supriya-ugen-stubs"
+version = "0.1.0"
+source = { git = "https://github.com/jleen/supriya-ugen-stubs#0bd8c6ee69801ee747e0a35b89e9ae5a787c6f7b" }
 
 [[package]]
 name = "textual"
